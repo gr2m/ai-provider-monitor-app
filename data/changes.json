@@ -1,5 +1,17 @@
 [
   {
+    "provider": "gladia",
+    "route": "/v2/transcription",
+    "method": "GET",
+    "change": "removed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Removed 'wo' (Wolof) from TranscriptionLanguageCodeEnum used across response schemas (e.g., utterances, languages).",
+    "date": "2026-11-30"
+  },
+  {
     "provider": "fal",
     "route": "models/pricing/estimate",
     "method": "POST",
