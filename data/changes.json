@@ -49,6 +49,30 @@
     "date": "2026-11-30"
   },
   {
+    "provider": "openai",
+    "route": "/evals",
+    "method": "GET",
+    "change": "added",
+    "target": "route",
+    "breaking": false,
+    "deprecated": true,
+    "doc_only": false,
+    "note": "Route is now marked as deprecated.",
+    "date": "2026-11-30"
+  },
+  {
+    "provider": "openai",
+    "route": "/evals",
+    "method": "GET",
+    "change": "changed",
+    "target": "route",
+    "breaking": false,
+    "deprecated": true,
+    "doc_only": true,
+    "note": "Description updated to note deprecation, shutdown date (Nov 30, 2026), and migration link to Promptfoo.",
+    "date": "2026-11-30"
+  },
+  {
     "provider": "fal",
     "route": "models/pricing/estimate",
     "method": "POST",
