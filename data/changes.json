@@ -73,6 +73,30 @@
     "date": "2026-11-30"
   },
   {
+    "provider": "openai",
+    "route": "/responses?beta=true",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "The 'prompt' field in request schema is now deprecated; use prompts in application code instead.",
+    "date": "2026-11-30"
+  },
+  {
+    "provider": "openai",
+    "route": "/responses?beta=true",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated BetaPrompt description to mark deprecation and scheduled shutdown; recommends migrating to prompts in code.",
+    "date": "2026-11-30"
+  },
+  {
     "provider": "fal",
     "route": "models/pricing/estimate",
     "method": "POST",
