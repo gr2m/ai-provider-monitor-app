@@ -73,6 +73,54 @@
     "date": "2026-12-01"
   },
   {
+    "provider": "fal",
+    "route": "/models/pricing/estimate",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Top-level confidence enum changed: 'statistical' replaced by 'approximate'.",
+    "date": "2026-12-01"
+  },
+  {
+    "provider": "fal",
+    "route": "/models/pricing/estimate",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Item component confidence enum changed: 'statistical' replaced by 'approximate'.",
+    "date": "2026-12-01"
+  },
+  {
+    "provider": "fal",
+    "route": "/models/pricing/estimate",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Per-request confidence enum changed: 'statistical' replaced by 'approximate'.",
+    "date": "2026-12-01"
+  },
+  {
+    "provider": "fal",
+    "route": "/models/pricing/estimate",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Per-request known_confidence enum changed: 'statistical' replaced by 'approximate'.",
+    "date": "2026-12-01"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}?beta=true",
     "method": "GET",
