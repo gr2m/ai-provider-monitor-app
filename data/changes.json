@@ -50,6 +50,30 @@
   },
   {
     "provider": "anthropic",
+    "route": "/v1/sessions/{session_id}?beta=true",
+    "method": "POST",
+    "change": "added",
+    "target": "request",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added a maxLength constraint (19) to BetaMonetaryAmount.amount (string of minor units). This tightens validation for request bodies that include budgets.",
+    "date": "2026-12-01"
+  },
+  {
+    "provider": "anthropic",
+    "route": "/v1/sessions/{session_id}?beta=true",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Response schema now includes maxLength 19 for BetaMonetaryAmount.amount. This documents the limit but does not impact existing responses.",
+    "date": "2026-12-01"
+  },
+  {
+    "provider": "anthropic",
     "route": "v1/agents/{agent_id}?beta=true",
     "method": "GET",
     "change": "removed",
