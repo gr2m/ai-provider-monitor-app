@@ -133,6 +133,18 @@
     "date": "2026-12-01"
   },
   {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/health/alert_rules",
+    "method": "POST",
+    "change": "added",
+    "target": "route",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Creates a project-scoped health alert rule for the given project_id; accepts condition, filters, and notifications; returns HealthAlertRuleResource. Requires Admin API key.",
+    "date": "2026-12-01"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}?beta=true",
     "method": "GET",
