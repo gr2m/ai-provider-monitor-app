@@ -26,6 +26,30 @@
   },
   {
     "provider": "anthropic",
+    "route": "/v1/messages",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new overloaded_error details variant storage_not_ready (503 Unavailable)",
+    "date": "2026-12-01"
+  },
+  {
+    "provider": "anthropic",
+    "route": "/v1/messages",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added schema components.schemas.StorageNotReadyErrorDetails",
+    "date": "2026-12-01"
+  },
+  {
+    "provider": "anthropic",
     "route": "v1/agents/{agent_id}?beta=true",
     "method": "GET",
     "change": "removed",
