@@ -121,6 +121,18 @@
     "date": "2026-12-01"
   },
   {
+    "provider": "openai",
+    "route": "/agents",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated description of CompactionResource.async to clarify it is always false and compaction is blocking.",
+    "date": "2026-12-01"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}?beta=true",
     "method": "GET",
