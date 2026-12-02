@@ -12,6 +12,18 @@
     "date": "2026-12-02"
   },
   {
+    "provider": "openai",
+    "route": "/agents/environments/{environment_id}/files",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated EnvironmentFileResource description to clarify it may include accepted or present files; no schema changes.",
+    "date": "2026-12-02"
+  },
+  {
     "provider": "gladia",
     "route": "v2/live",
     "method": "GET",
