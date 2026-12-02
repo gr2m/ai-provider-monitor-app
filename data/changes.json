@@ -1,5 +1,17 @@
 [
   {
+    "provider": "openai",
+    "route": "/realtime/calls",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "audio.input.noise_reduction schema now explicitly allows object or null and removes the previous 'not' type constraint; behavior remains equivalent and non-breaking.",
+    "date": "2026-12-02"
+  },
+  {
     "provider": "gladia",
     "route": "v2/live",
     "method": "GET",
