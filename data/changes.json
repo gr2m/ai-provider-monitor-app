@@ -275,6 +275,66 @@
     "date": "2026-12-02"
   },
   {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys/{api_key_id}",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added spend_limit property to ProjectApiKey response object (nullable, references spend_limit schema).",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys/{api_key_id}",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added spend_limit schema used by ProjectApiKey.spend_limit.",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys/{api_key_id}",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added ApiKeySpendLimitBody schema describing hard spend limit details.",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys/{api_key_id}",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added ApiKeySpendLimitEnforcementBody schema for enforcement state.",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys/{api_key_id}",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added ApiKeySpendLimitEnforcementStatus enum (inactive | enforcing).",
+    "date": "2026-12-02"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true&bedrock=true",
     "method": "POST",
