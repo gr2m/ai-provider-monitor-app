@@ -155,6 +155,18 @@
     "date": "2026-12-02"
   },
   {
+    "provider": "gladia",
+    "route": "/v2/transcription",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Clarified TranslationDTO.error description (now notes it is null on success and refers to failed model instead of addon).",
+    "date": "2026-12-02"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true&bedrock=true",
     "method": "POST",
