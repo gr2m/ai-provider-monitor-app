@@ -167,6 +167,30 @@
     "date": "2026-12-02"
   },
   {
+    "provider": "zai",
+    "route": "/paas/v4/tokenizer",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Doc updated: file_id now noted as supported by GLM-5.4 and GLM-5.3-Flash.",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "zai",
+    "route": "/paas/v4/tokenizer",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Doc updated: file_url now noted as supported by GLM-5.4 and GLM-5.3-Flash.",
+    "date": "2026-12-02"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true&bedrock=true",
     "method": "POST",
