@@ -24,6 +24,42 @@
     "date": "2026-12-02"
   },
   {
+    "provider": "zai",
+    "route": "/paas/v4/chat/completions",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Model enum updated to include new model glm-5.4 for text requests.",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "zai",
+    "route": "/paas/v4/chat/completions",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Default text model changed from glm-5.3 to glm-5.4.",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "zai",
+    "route": "/paas/v4/chat/completions",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Descriptions updated to reference GLM-5.4 and capabilities across multiple fields.",
+    "date": "2026-12-02"
+  },
+  {
     "provider": "gladia",
     "route": "v2/live",
     "method": "GET",
