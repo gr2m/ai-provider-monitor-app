@@ -335,6 +335,78 @@
     "date": "2026-12-02"
   },
   {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys",
+    "method": "GET",
+    "change": "changed",
+    "target": "route",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Operation description expanded with status filtering behavior, retention, pagination guidance, and omissions.",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys",
+    "method": "GET",
+    "change": "added",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added `status` query parameter to filter keys by credential status (active, inactive, all).",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys",
+    "method": "GET",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Clarified `owner_project_access` semantics and its independence from key `status`.",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "400 response description expanded to include orgs without history listing for `status=inactive` or `all`.",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added `status` field to ProjectApiKey (enum active|inactive); field is now required in responses.",
+    "date": "2026-12-02"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/projects/{project_id}/api_keys",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added `deleted_at` field to ProjectApiKey indicating revocation time (nullable unixtime).",
+    "date": "2026-12-02"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true&bedrock=true",
     "method": "POST",
