@@ -1,6 +1,30 @@
 [
   {
     "provider": "openai",
+    "route": "/agents/sessions",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated description of SessionResource.usage to clarify it includes subagents' usage.",
+    "date": "2026-12-03"
+  },
+  {
+    "provider": "openai",
+    "route": "/agents/sessions",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated description of SessionBudgetControlResource.consumed to note it includes subagents' spend.",
+    "date": "2026-12-03"
+  },
+  {
+    "provider": "openai",
     "route": "agents/environments/{environment_id}/files",
     "method": "GET",
     "change": "changed",
