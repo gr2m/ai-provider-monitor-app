@@ -311,6 +311,18 @@
     "date": "2026-12-03"
   },
   {
+    "provider": "black-forest-labs",
+    "route": "/v1/flux-3.1-image",
+    "method": "POST",
+    "change": "added",
+    "target": "route",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Introduces POST /v1/flux-3.1-image to generate or edit images with FLUX 3.1 using a prompt and optional images or mask; supports bounding boxes, size/aspect controls, grounding, safety settings, and async polling or webhook responses.",
+    "date": "2026-12-03"
+  },
+  {
     "provider": "cohere",
     "route": "v1/chat",
     "method": "POST",
