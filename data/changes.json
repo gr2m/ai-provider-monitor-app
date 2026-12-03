@@ -455,6 +455,42 @@
     "date": "2026-12-03"
   },
   {
+    "provider": "openai",
+    "route": "/organization/audit_logs",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Inline schema now used for external_storage.registered.data.provider instead of $ref to components.schemas.provider.",
+    "date": "2026-12-03"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/audit_logs",
+    "method": "GET",
+    "change": "removed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Removed components.schemas.provider; provider schema is now defined inline under the AuditLog external_storage.registered event.",
+    "date": "2026-12-03"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/audit_logs",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new provider variant custom_endpoint to external_storage.registered.data.provider.",
+    "date": "2026-12-03"
+  },
+  {
     "provider": "cohere",
     "route": "v1/chat",
     "method": "POST",
