@@ -347,6 +347,18 @@
     "date": "2026-12-03"
   },
   {
+    "provider": "anthropic",
+    "route": "/v1/vaults/{vault_id}/credentials?beta=true",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "BetaManagedAgentsCredential.created_at and updated_at now use allOf wrapping the BetaTimestamp ref instead of a direct $ref; no functional schema change expected.",
+    "date": "2026-12-03"
+  },
+  {
     "provider": "cohere",
     "route": "v1/chat",
     "method": "POST",
