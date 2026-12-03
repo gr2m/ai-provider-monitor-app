@@ -335,6 +335,18 @@
     "date": "2026-12-03"
   },
   {
+    "provider": "anthropic",
+    "route": "/v1/sessions/{session_id}/events/stream?beta=true&bedrock=true",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Several response component properties now wrap $ref in allOf (no functional change).",
+    "date": "2026-12-03"
+  },
+  {
     "provider": "cohere",
     "route": "v1/chat",
     "method": "POST",
