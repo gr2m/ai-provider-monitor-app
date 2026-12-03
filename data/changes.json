@@ -323,6 +323,18 @@
     "date": "2026-12-03"
   },
   {
+    "provider": "anthropic",
+    "route": "/v1/agents/{agent_id}/archive?beta=true",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Several response component properties switched from direct $ref to allOf wrapping; no functional impact.",
+    "date": "2026-12-03"
+  },
+  {
     "provider": "cohere",
     "route": "v1/chat",
     "method": "POST",
