@@ -419,6 +419,42 @@
     "date": "2026-12-03"
   },
   {
+    "provider": "openai",
+    "route": "/organization/usage/audio_speeches",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added completion_window property to UsageCompletionsResult.",
+    "date": "2026-12-03"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/usage/audio_speeches",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new schema components/schemas/completion_window used by UsageCompletionsResult.",
+    "date": "2026-12-03"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/usage/audio_speeches",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new schema components/schemas/ReportedCompletionWindow (enum: 2h, 8h, unlabeled).",
+    "date": "2026-12-03"
+  },
+  {
     "provider": "cohere",
     "route": "v1/chat",
     "method": "POST",
