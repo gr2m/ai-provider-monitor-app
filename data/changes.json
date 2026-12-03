@@ -359,6 +359,66 @@
     "date": "2026-12-03"
   },
   {
+    "provider": "togetherai",
+    "route": "/v1/audio/speech",
+    "method": "POST",
+    "change": "removed",
+    "target": "request",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Removed 'canopylabs/orpheus-3b-0.1-ft' from the documented model enum for the 'model' property.",
+    "date": "2026-12-03"
+  },
+  {
+    "provider": "togetherai",
+    "route": "/v1/audio/speech",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated model description to remove Orpheus from the list of supported TTS models.",
+    "date": "2026-12-03"
+  },
+  {
+    "provider": "togetherai",
+    "route": "/v1/audio/speech",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated response_encoding description to remove Orpheus mention.",
+    "date": "2026-12-03"
+  },
+  {
+    "provider": "togetherai",
+    "route": "/v1/audio/speech",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated sample_rate description to remove Orpheus mention.",
+    "date": "2026-12-03"
+  },
+  {
+    "provider": "togetherai",
+    "route": "/v1/audio/speech",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated voice description to remove Orpheus-specific example.",
+    "date": "2026-12-03"
+  },
+  {
     "provider": "cohere",
     "route": "v1/chat",
     "method": "POST",
