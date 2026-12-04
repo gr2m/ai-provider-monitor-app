@@ -48,6 +48,18 @@
     "date": "2026-12-04"
   },
   {
+    "provider": "black-forest-labs",
+    "route": "/v1/flux-2-flex",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Reduced maximum allowed safety_tolerance from 7 to 6; description updated to clarify policy limits. Requests using values >6 may now fail validation.",
+    "date": "2026-12-04"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
