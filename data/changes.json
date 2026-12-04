@@ -144,6 +144,42 @@
     "date": "2026-12-04"
   },
   {
+    "provider": "openai",
+    "route": "/agents/sessions/{session_id}",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new AgentToolResource variants 'memory' and 'history' to the discriminator mapping and oneOf union; clients that assume a closed set of tool types may need updates.",
+    "date": "2026-12-04"
+  },
+  {
+    "provider": "openai",
+    "route": "/agents/sessions/{session_id}",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new response schemas for agent tools: AgentToolResourceMemory and AgentToolResourceHistory.",
+    "date": "2026-12-04"
+  },
+  {
+    "provider": "openai",
+    "route": "/agents/sessions/{session_id}",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": true,
+    "doc_only": false,
+    "note": "In AgentToolResourceMemory, added deprecated alias property memory_store_id for store_id.",
+    "date": "2026-12-04"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
