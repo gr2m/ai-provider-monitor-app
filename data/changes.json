@@ -84,6 +84,66 @@
     "date": "2026-12-04"
   },
   {
+    "provider": "openai",
+    "route": "/agents",
+    "method": "POST",
+    "change": "added",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new tool type 'memory' to agent tools configuration.",
+    "date": "2026-12-04"
+  },
+  {
+    "provider": "openai",
+    "route": "/agents",
+    "method": "POST",
+    "change": "added",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new tool type 'history' to agent tools configuration.",
+    "date": "2026-12-04"
+  },
+  {
+    "provider": "openai",
+    "route": "/agents",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new tool resource type 'memory' in agent tools response.",
+    "date": "2026-12-04"
+  },
+  {
+    "provider": "openai",
+    "route": "/agents",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new tool resource type 'history' in agent tools response.",
+    "date": "2026-12-04"
+  },
+  {
+    "provider": "openai",
+    "route": "/agents",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": true,
+    "doc_only": false,
+    "note": "Added deprecated alias property 'memory_store_id' to PersistedAgentToolResourceMemory (alias of 'store_id').",
+    "date": "2026-12-04"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
