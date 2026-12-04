@@ -60,6 +60,30 @@
     "date": "2026-12-04"
   },
   {
+    "provider": "black-forest-labs",
+    "route": "/v1/flux-tools/video-edit-v1",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "safety_tolerance maximum reduced from 7 to 6",
+    "date": "2026-12-04"
+  },
+  {
+    "provider": "black-forest-labs",
+    "route": "/v1/flux-tools/video-edit-v1",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated safety_tolerance description to reflect new range and org policy note",
+    "date": "2026-12-04"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
