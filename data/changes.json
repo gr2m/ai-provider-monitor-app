@@ -1,5 +1,41 @@
 [
   {
+    "provider": "moonshotai",
+    "route": "/v1/chat/completions",
+    "method": "POST",
+    "change": "removed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Removed required field constraint for messages in ChatRequestBase; messages is now optional for kimi-k2.x requests (k3-series still require messages via KimiK3ChatRequestBase).",
+    "date": "2026-12-04"
+  },
+  {
+    "provider": "moonshotai",
+    "route": "/v1/chat/completions",
+    "method": "POST",
+    "change": "removed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Removed required fields cached_tokens and cache_write_tokens from ChatCompletionResponse.usage.prompt_tokens_details; clients should handle their absence.",
+    "date": "2026-12-04"
+  },
+  {
+    "provider": "moonshotai",
+    "route": "/v1/chat/completions",
+    "method": "POST",
+    "change": "removed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Removed required fields cached_tokens and cache_write_tokens from ChatCompletionChunk.usage.prompt_tokens_details in streaming responses; clients should handle their absence.",
+    "date": "2026-12-04"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
