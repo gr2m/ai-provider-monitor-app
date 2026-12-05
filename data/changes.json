@@ -52,6 +52,30 @@
     "diff_url": "https://github.com/gr2m/ai-provider-monitor/pull/1329"
   },
   {
+    "provider": "openai",
+    "route": "/images/edits",
+    "method": "POST",
+    "change": "added",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added moderation parameter to multipart CreateImageEditRequest to control content filtering (auto|low), defaulting to auto.",
+    "date": "2026-12-05"
+  },
+  {
+    "provider": "openai",
+    "route": "/images/edits",
+    "method": "POST",
+    "change": "added",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Introduced ImageModeration enum used by multipart moderation parameter.",
+    "date": "2026-12-05"
+  },
+  {
     "provider": "black-forest-labs",
     "route": "v1/flux-2-flex",
     "method": "POST",
