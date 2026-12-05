@@ -1,5 +1,41 @@
 [
   {
+    "provider": "openai",
+    "route": "/organization/costs",
+    "method": "GET",
+    "change": "added",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Added example value for query parameter start_time.",
+    "date": "2026-12-05"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/costs",
+    "method": "GET",
+    "change": "added",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Added example value for query parameter end_time.",
+    "date": "2026-12-05"
+  },
+  {
+    "provider": "openai",
+    "route": "/organization/costs",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Added example for 200 OK response body.",
+    "date": "2026-12-05"
+  },
+  {
     "provider": "moonshotai",
     "route": "/v1/chat/completions",
     "method": "POST",
