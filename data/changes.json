@@ -1,5 +1,29 @@
 [
   {
+    "provider": "deepgram",
+    "route": "/v1/agent/settings/think/models",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added NVIDIA models as a new variant in the models list response.",
+    "date": "2026-12-07"
+  },
+  {
+    "provider": "deepgram",
+    "route": "/v1/agent/settings/think/models",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added Deepgram models (Early Access) as a new variant in the models list response, including a new enum for Deepgram model IDs.",
+    "date": "2026-12-07"
+  },
+  {
     "provider": "openai",
     "route": "images/edits",
     "method": "POST",
