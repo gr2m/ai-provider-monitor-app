@@ -24,6 +24,54 @@
     "date": "2026-12-07"
   },
   {
+    "provider": "gladia",
+    "route": "/v2/transcription",
+    "method": "GET",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated example value for date query parameter.",
+    "date": "2026-12-07"
+  },
+  {
+    "provider": "gladia",
+    "route": "/v2/transcription",
+    "method": "GET",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated example value for before_date query parameter.",
+    "date": "2026-12-07"
+  },
+  {
+    "provider": "gladia",
+    "route": "/v2/transcription",
+    "method": "GET",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Updated example value for after_date query parameter.",
+    "date": "2026-12-07"
+  },
+  {
+    "provider": "gladia",
+    "route": "/v2/transcription",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Clarified description for TranslationDTO.error field; no schema change.",
+    "date": "2026-12-07"
+  },
+  {
     "provider": "openai",
     "route": "images/edits",
     "method": "POST",
