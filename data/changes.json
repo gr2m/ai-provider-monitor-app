@@ -1507,6 +1507,66 @@
     "date": "2026-12-08"
   },
   {
+    "provider": "deepgram",
+    "route": "/v1/agent/settings/think/models",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added discriminator on AgentThinkModelsV1ResponseModelsItems using the provider property.",
+    "date": "2026-12-08"
+  },
+  {
+    "provider": "deepgram",
+    "route": "/v1/agent/settings/think/models",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "provider is now an enum (snake_case) per model type and is used as the discriminator; previously it had no explicit type/enum.",
+    "date": "2026-12-08"
+  },
+  {
+    "provider": "deepgram",
+    "route": "/v1/agent/settings/think/models",
+    "method": "GET",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Renamed id $ref component targets for several providers (no change to allowed values).",
+    "date": "2026-12-08"
+  },
+  {
+    "provider": "deepgram",
+    "route": "/v1/agent/settings/think/models",
+    "method": "GET",
+    "change": "removed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Removed old per-provider item component schemas and legacy id enum component schemas; inlined oneOf branches now used with a discriminator.",
+    "date": "2026-12-08"
+  },
+  {
+    "provider": "deepgram",
+    "route": "/v1/agent/settings/think/models",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added new id enum component schemas used by discriminator-based branches.",
+    "date": "2026-12-08"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
