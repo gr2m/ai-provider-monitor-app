@@ -1495,6 +1495,18 @@
     "diff_url": "https://github.com/gr2m/ai-provider-monitor/pull/1334"
   },
   {
+    "provider": "openai",
+    "route": "/organization/invites",
+    "method": "POST",
+    "change": "changed",
+    "target": "route",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Route description updated to clarify Admin API keys cannot create owner-role invites and directs users to the Members page for owner invites.",
+    "date": "2026-12-08"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
