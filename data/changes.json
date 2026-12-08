@@ -1567,6 +1567,18 @@
     "date": "2026-12-08"
   },
   {
+    "provider": "gladia",
+    "route": "/v2/transcription",
+    "method": "GET",
+    "change": "removed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Removed 'wo' (Wolof) from TranscriptionLanguageCodeEnum; responses will no longer include this value.",
+    "date": "2026-12-08"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
