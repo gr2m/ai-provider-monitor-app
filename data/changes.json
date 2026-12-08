@@ -1579,6 +1579,42 @@
     "date": "2026-12-08"
   },
   {
+    "provider": "openai",
+    "route": "/images/generations",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "ImagesResponse now includes a model field indicating the effective image model ID used.",
+    "date": "2026-12-08"
+  },
+  {
+    "provider": "openai",
+    "route": "/images/generations",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Streaming completed event payload (image_generation.completed) now includes a model field.",
+    "date": "2026-12-08"
+  },
+  {
+    "provider": "openai",
+    "route": "/images/generations",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Introduced reusable model schema describing the returned image model ID (may be a dated version).",
+    "date": "2026-12-08"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
