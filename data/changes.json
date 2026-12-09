@@ -1,6 +1,18 @@
 [
   {
     "provider": "openai",
+    "route": "/conversations",
+    "method": "POST",
+    "change": "removed",
+    "target": "request",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Local Shell tool support removed. LocalShellToolCall, LocalShellToolCallOutput, and LocalShellToolParam are no longer accepted and were removed from the allowed request item/tool unions.",
+    "date": "2026-12-09"
+  },
+  {
+    "provider": "openai",
     "route": "agents/automations",
     "method": "GET",
     "change": "changed",
