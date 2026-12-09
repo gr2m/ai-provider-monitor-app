@@ -1022,6 +1022,30 @@
     "date": "2026-12-09"
   },
   {
+    "provider": "togetherai",
+    "route": "/v1/responses",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Added example value for ResponsesObject.background (false).",
+    "date": "2026-12-09"
+  },
+  {
+    "provider": "togetherai",
+    "route": "/v1/responses",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Added example value for ResponsesObject.store (false).",
+    "date": "2026-12-09"
+  },
+  {
     "provider": "deepgram",
     "route": "v1/agent/settings/think/models",
     "method": "GET",
