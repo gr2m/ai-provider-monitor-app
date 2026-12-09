@@ -1070,6 +1070,30 @@
     "date": "2026-12-09"
   },
   {
+    "provider": "black-forest-labs",
+    "route": "/v1/get_result",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Added description to SettledCostResultResponse.result detailing upsampled_prompt behavior for media results; no schema change.",
+    "date": "2026-12-09"
+  },
+  {
+    "provider": "black-forest-labs",
+    "route": "/v1/get_result",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Added description to ResultResponse.result detailing upsampled_prompt behavior for media results; no schema change.",
+    "date": "2026-12-09"
+  },
+  {
     "provider": "deepgram",
     "route": "v1/agent/settings/think/models",
     "method": "GET",
