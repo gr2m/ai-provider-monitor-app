@@ -962,6 +962,66 @@
     "diff_url": "https://github.com/gr2m/ai-provider-monitor/pull/1339"
   },
   {
+    "provider": "fal",
+    "route": "/models/pricing/estimate",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Renamed rated_amount to cost_subtotal across the request-based estimate response (top-level, item, and per_request) and updated required lists accordingly.",
+    "date": "2026-12-09"
+  },
+  {
+    "provider": "fal",
+    "route": "/models/pricing/estimate",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": true,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Error type enum updated: added not_supported and estimate_unavailable; removed estimate_not_registered, schema_mismatch, pricing_not_configured, pricing_unloadable, estimator_error.",
+    "date": "2026-12-09"
+  },
+  {
+    "provider": "fal",
+    "route": "/models/pricing/estimate",
+    "method": "POST",
+    "change": "changed",
+    "target": "route",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Route description now clarifies that amounts are USD strings and introduces cost_subtotal as list price before discounts; mentions status partial sums cost_subtotal; and notes unsupported endpoints return not_supported (was pricing_not_configured/estimate_not_registered).",
+    "date": "2026-12-09"
+  },
+  {
+    "provider": "fal",
+    "route": "/models/pricing/estimate",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "per_request.clamped description now references cost_subtotal instead of rated_amount.",
+    "date": "2026-12-09"
+  },
+  {
+    "provider": "fal",
+    "route": "/models/pricing/estimate",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": true,
+    "note": "Error type description now documents meanings for not_supported and estimate_unavailable.",
+    "date": "2026-12-09"
+  },
+  {
     "provider": "deepgram",
     "route": "v1/agent/settings/think/models",
     "method": "GET",
