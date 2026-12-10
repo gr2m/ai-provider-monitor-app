@@ -17313,6 +17313,18 @@
     "date": "2026-12-10"
   },
   {
+    "provider": "togetherai",
+    "route": "/v1/org/billing/usage",
+    "method": "GET",
+    "change": "added",
+    "target": "route",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Introduces GET /v1/org/billing/usage to return an organization’s monthly billing usage as cost-annotated line items grouped by day or hour, with pagination and optional fixed-spend proration; accessible to org-admin credentials (org-scoped keys/CLI), not project-scoped keys.",
+    "date": "2026-12-10"
+  },
+  {
     "provider": "black-forest-labs",
     "route": "v1/flux-3.1-video",
     "method": "POST",
