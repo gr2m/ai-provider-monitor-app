@@ -2010,6 +2010,78 @@
     "date": "2026-12-11"
   },
   {
+    "provider": "openai",
+    "route": "/responses/{response_id}/cancel",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "WebSearchToolCall now returns a results array of web search results (text or image).",
+    "date": "2026-12-11"
+  },
+  {
+    "provider": "openai",
+    "route": "/responses/{response_id}/cancel",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added schemas to represent web search results.",
+    "date": "2026-12-11"
+  },
+  {
+    "provider": "openai",
+    "route": "/responses/{response_id}/cancel",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "WebSearchTool now supports image_settings configuration.",
+    "date": "2026-12-11"
+  },
+  {
+    "provider": "openai",
+    "route": "/responses/{response_id}/cancel",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "WebSearchTool now supports selecting search_content_types (e.g., text, image).",
+    "date": "2026-12-11"
+  },
+  {
+    "provider": "openai",
+    "route": "/responses/{response_id}/cancel",
+    "method": "POST",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added supporting schemas for new WebSearchTool options.",
+    "date": "2026-12-11"
+  },
+  {
+    "provider": "openai",
+    "route": "/responses/{response_id}/cancel",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "WebSearchPreviewTool.search_content_types marked response-only (readOnly added).",
+    "date": "2026-12-11"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
