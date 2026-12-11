@@ -1,5 +1,17 @@
 [
   {
+    "provider": "fal",
+    "route": "/account/spending-alerts",
+    "method": "GET",
+    "change": "added",
+    "target": "route",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "New GET /account/spending-alerts endpoint lists account spending alerts (newest first), supports pagination via limit/cursor and optional subject_type filtering; requires billing:spending:read; returns alert details including period, threshold_cents, auto_lock, and timestamps.",
+    "date": "2026-12-11"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
