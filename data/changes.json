@@ -1986,6 +1986,30 @@
     "date": "2026-12-11"
   },
   {
+    "provider": "openai",
+    "route": "/agents/history_stores/{store_id}/sessions",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Added optional expires_after to SessionResource to indicate inactivity timeout for a session.",
+    "date": "2026-12-11"
+  },
+  {
+    "provider": "openai",
+    "route": "/agents/history_stores/{store_id}/sessions",
+    "method": "GET",
+    "change": "added",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Introduced SessionExpirationResource schema used by SessionResource.expires_after.",
+    "date": "2026-12-11"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
