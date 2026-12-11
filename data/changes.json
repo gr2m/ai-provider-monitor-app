@@ -12,6 +12,30 @@
     "date": "2026-12-11"
   },
   {
+    "provider": "openai",
+    "route": "/decisions",
+    "method": "POST",
+    "change": "changed",
+    "target": "request",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Replaced single-value enums with const across request schemas (including prompt cache TTL, message roles/types, tool call types, and prompt_cache_breakpoint.mode). No behavioral impact.",
+    "date": "2026-12-11"
+  },
+  {
+    "provider": "openai",
+    "route": "/decisions",
+    "method": "POST",
+    "change": "changed",
+    "target": "response",
+    "breaking": false,
+    "deprecated": false,
+    "doc_only": false,
+    "note": "Replaced single-value enums with const across response answer schemas. No behavioral impact.",
+    "date": "2026-12-11"
+  },
+  {
     "provider": "anthropic",
     "route": "v1/agents/{agent_id}/archive?beta=true",
     "method": "POST",
